@@ -101,6 +101,3 @@ As imagens Prometheus/Grafana são fixadas por versão, mas o scan atual cobre a
 Referências: https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images
  e https://github.com/aquasecurity/trivy-action
 
-## Upload pelo navegador
-
-Crie o repositório público com README inicial. Envie os arquivos e pastas da raiz (não a pasta externa). Confira os arquivos ocultos .gitignore e .dockerignore. Para garantir o workflow, use Add file > Create new file e digite `.github/workflows/ci.yml`; cole o conteúdo de ci.yml do ZIP (pode abrir no Bloco de Notas). Faça commit na main. Actions > CI-CD > Run workflow permite execução manual. Não use tokens pessoais nem desative o scan para forçar sucesso. Se houver falha, abra o job específico e baixe os artefatos.
