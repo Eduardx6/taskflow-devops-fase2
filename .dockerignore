@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+infra
+monitoring
+scripts
+.deploy
+.env
+*.tfstate*
+evidence
